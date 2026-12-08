@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: HelloWoW
+## Notes: Minimal test addon for World of Warcraft: Forever development workflow.
+## Author: Local Dev
+## Version: 0.1.0
+
+Core.lua
